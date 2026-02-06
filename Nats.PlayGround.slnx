@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Nats.PlayGround/Nats.Publisher.csproj" />
+  <Project Path="Nats.Receiver/Nats.Receiver.csproj" />
+</Solution>
